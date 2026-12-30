@@ -247,7 +247,7 @@ export type PlayItem = {
   takeaway?: string;
   tags: string[];
   links: { label: string; href: string }[];
-  glyph: 'flow' | 'doc' | 'display' | 'wallet' | 'shield' | 'rack' | 'snake';
+  glyph: 'flow' | 'doc' | 'display' | 'wallet' | 'shield' | 'rack' | 'snake' | 'jetpack';
 };
 
 export const PLAYGROUND: PlayItem[] = [
@@ -260,6 +260,13 @@ export const PLAYGROUND: PlayItem[] = [
       { label: 'Try the prototype', href: 'https://flowmind-creator-92.lovable.app/' },
       { label: 'Read the deck', href: '/FlowMind_Deck.pdf' },
     ],
+  },
+  {
+    id: 'jugaadganj', kind: 'Game', title: 'Jugaadganj', glyph: 'jetpack',
+    line: 'A 3v3 jetpack shooter set in small-town UP: sugar mill against brick kiln, three zones, three minutes. Nothing to install.',
+    takeaway: 'Bots fill the empty places, so nobody waits for a full lobby.',
+    tags: ['Node.js', 'WebSockets', 'Canvas'],
+    links: [{ label: 'Play it', href: 'https://game.sidmatrix.xyz' }],
   },
   {
     id: 'relay', kind: 'Research', title: 'Relay.app onboarding', glyph: 'doc',

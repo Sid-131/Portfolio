@@ -38,6 +38,8 @@ export function Glyph({ name }: { name: string }) {
       return (<svg {...s}><path d="M60 8 36 17v18c0 15 10 24 24 29 14-5 24-14 24-29V17Z" /><path d="M48 18v18c0 9 5 15 12 18 7-3 12-9 12-18V18" stroke="var(--accent)" /><path d="m54 35 4 4 8-9" /></svg>);
     case 'rack':
       return (<svg {...s}><rect x="30" y="6" width="60" height="60" rx="6" /><path d="M30 26h60M30 46h60" /><circle cx="78" cy="16" r="2.4" fill="var(--ok)" stroke="none" /><circle cx="78" cy="36" r="2.4" fill="var(--ok)" stroke="none" /><circle cx="78" cy="56" r="2.4" fill="var(--accent)" stroke="none" /><path d="M40 16h22M40 36h22M40 56h22" /></svg>);
+    case 'jetpack':
+      return (<svg {...s}><circle cx="64" cy="14" r="7" /><path d="M64 21v20M64 27l18 4M64 41l10 9M64 41l-3 13" /><path d="M80 27h16v5H80" /><rect x="46" y="21" width="11" height="22" rx="5" /><path d="M48 48l3.5 15 3.5-15" stroke="var(--accent)" /><path d="M8 60h24M88 60h24" /><path d="M20 60V44l10 4-10 4" stroke="var(--accent)" /></svg>);
     default:
       return (<svg {...s}><path d="M18 50h30V28h26v16h22" /><rect x="94" y="40" width="8" height="8" rx="2" fill="var(--accent)" stroke="none" /><rect x="40" y="16" width="6" height="6" rx="1.5" /></svg>);
   }
