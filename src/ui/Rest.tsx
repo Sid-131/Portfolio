@@ -487,8 +487,8 @@ export function Footer() {
       </VelocityMarquee>
       <div className="wrap foot__bar">
         <span>© 2026 Siddhant Singh. Self-hosted on a 2019 laptop.</span>
-        <span style={{ display: 'flex', gap: 20 }}>
-          <a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#top">Back to top</a>
+        <span style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 20px' }}>
+          <a href="#work">Work</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#top">Back to top</a><a href="/mirzapur/">Jugaadganj version</a>
         </span>
       </div>
     </footer>
